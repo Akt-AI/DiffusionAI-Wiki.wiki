@@ -3,6 +3,9 @@
 * [Infobell](https://github.com/KrArunT)
 * [Infobell Wiki](https://github.com/KrArunT/InfobellIT-Gen-AI?tab=readme-ov-file)
 * [Git Setup Example](https://github.com/Akt-AI/DiffusionAI-Wiki/wiki/Git%E2%80%90Example)
+* [Overleaf](https://www.overleaf.com)
+* [Mendley](https://www.mendeley.com/)
+* [Linekedin Update]()
 
 ## MyProfile:
 * [MyCV]()
