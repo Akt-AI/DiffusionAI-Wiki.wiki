@@ -6,6 +6,7 @@
 * [Overleaf](https://www.overleaf.com)
 * [Mendley](https://www.mendeley.com/)
 * [Linekedin Update]()
+* [GenAIFromScratchBook](https://github.com/Akt-AI/GenAIFromScratchBook)
 
 ## MyProfile:
 * [MyCV]()
