@@ -1,4 +1,4 @@
-# Projects
+# [Projects](https://github.com/Akt-AI/Projects)
 * [Agentic Workflows](https://github.com/Akt-AI/AgenticFlow/tree/main)
 * [Terminal App](https://github.com/Akt-AI/Terminal-App)
 * [RAG](https://github.com/Akt-AI/Agents-bot)
