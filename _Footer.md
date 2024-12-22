@@ -1,6 +1,7 @@
 ## Important Links:
 * [HF](https://huggingface.co/ArunKr)
 * [Infobell](https://github.com/KrArunT)
+* [Infobell Wiki](https://github.com/KrArunT/InfobellIT-Gen-AI?tab=readme-ov-file)
 * [Git Setup Example](https://github.com/Akt-AI/DiffusionAI-Wiki/wiki/Git%E2%80%90Example)
 
 ## MyProfile:
