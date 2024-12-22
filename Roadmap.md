@@ -23,3 +23,5 @@
 * Applications and use-cases
 * Custom KD models
 * Model tuning pipeline with Knowledge distillation(KD) and Synthetic data
+* Re-certify GCP-MLE
+* Certifications (Architect)  
